@@ -1,0 +1,44 @@
+# Build outputs
+source/build/
+build/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.res
+*.old-*
+*.dmp
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
+
+# Local test artifacts (should not be committed)
+evidence/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.csv
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Keep prebuilt release binaries and docs
+!bin/*.exe
+!bin/*.dll
+!docs/*.md
